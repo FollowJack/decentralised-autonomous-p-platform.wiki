@@ -23,5 +23,9 @@ Do we know that it will be a success?
 Why?
 Decentralised?
 Is there a need?
+Will it succeed against the concurrence?
 
 How?
+Is this comparable with existing platforms?
+Can thos be useful for the endconsumer?
+Will it look like in the future?
