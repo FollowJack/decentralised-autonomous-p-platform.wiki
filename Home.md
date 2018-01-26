@@ -6,7 +6,7 @@ Plays a key role?
 What?
 Advantage?
 Disadvantage?
-Different Perspective?
+Different Perspective? Decentralised marketplace?
 Best case?
 Worst case?
 Are the most desireable services?
