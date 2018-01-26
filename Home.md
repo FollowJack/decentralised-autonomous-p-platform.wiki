@@ -25,8 +25,10 @@ Why?
 Decentralised?
 Is there a need?
 Will it succeed against the concurrence?
+Shouls I buy a P instead if a T?
 
 How?
 Is this comparable with existing platforms?
 Can thos be useful for the endconsumer?
 Will it look like in the future?
+How is this relevant for the endcustomer?
