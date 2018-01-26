@@ -9,6 +9,7 @@ Disadvantage?
 Different Perspective?
 Best case?
 Worst case?
+Are the most desireable services?
 
 Where?
 Is this a problem in the real world?
